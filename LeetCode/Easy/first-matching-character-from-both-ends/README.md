@@ -7,7 +7,6 @@
 **Problem:** [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/)
 **Topics:** Two Pointers, String
 **Patterns (inferred):** Two Pointers
-**Runtime:** Accepted Runtime: 0 ms
 
 ---
 
