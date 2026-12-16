@@ -7,7 +7,6 @@
 **Problem:** [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/)
 **Topics:** Array, Dynamic Programming
 **Patterns (inferred):** Two Pointers, Prefix Sum, Dynamic Programming
-**Runtime:** Accepted Runtime: 0 ms
 
 ---
 
