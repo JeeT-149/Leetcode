@@ -12,7 +12,7 @@ class Solution {
             int prev2 = nums[i-2];
             int keep = (curr>=prev) ? (prevkeep+1) : 1;
             int replacedprev = (curr>=prev) ? (prevreplacedprev+1) : 1;
-            if (curr >= prev2 || (prev2keep == 1 && curr >= keep)){
+            if (curr >= prev2 || (prev2keep == 1 && curr >= prev)){
                 int bridge = prev2keep+2;
                 if (bridge > replacedprev){
                     replacedprev = bridge;
